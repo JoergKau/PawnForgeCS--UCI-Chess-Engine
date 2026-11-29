@@ -1,0 +1,8 @@
+# Shell scripts must stay LF so their shebang works on macOS and Linux.
+*.sh text eol=lf
+# Windows batch files stay CRLF.
+*.bat text eol=crlf
+
+# Release archives and the embedded network are binary.
+*.zip binary
+*.nnue binary
